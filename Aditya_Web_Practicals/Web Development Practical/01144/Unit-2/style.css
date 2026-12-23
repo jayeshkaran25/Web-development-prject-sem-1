@@ -1,0 +1,8 @@
+body{font-family:Verdana,sans-serif;background:#e8f1ec;color:#17261f;margin:0;padding:24px;line-height:1.6}
+h1,h2{font-family:Georgia,serif;color:#14532d;margin-top:0}
+main{max-width:460px;margin:auto;background:#fff;padding:28px;border-top:8px solid #14532d}
+input,select{padding:9px;margin:4px 0 14px;border:1px solid #8aa597}
+input:not([type=checkbox]),select{width:100%;box-sizing:border-box}
+button{background:#14532d;color:#fff;border:0;padding:10px 16px;margin:0 6px 8px 0;cursor:pointer}
+button:hover{background:#b45309}
+#message{color:#14532d;font-weight:bold}
